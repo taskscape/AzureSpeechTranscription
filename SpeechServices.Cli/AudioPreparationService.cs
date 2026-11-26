@@ -112,7 +112,7 @@ internal sealed class AudioPreparationService
         {
             using var reader = new MediaFoundationReader(sourceAudioPath);
             var outputFormat = new WaveFormat(SpeechSampleRate, SpeechBitsPerSample, SpeechChannels);
-            using var resampler = new MediaFoundationResampler(reader, outputFormat)
+            using MediaFoundationResampler resampler = new(reader, outputFormat)
             {
                 ResamplerQuality = 60,
             };

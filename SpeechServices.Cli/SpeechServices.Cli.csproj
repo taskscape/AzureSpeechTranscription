@@ -9,10 +9,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AngleSharp" Version="1.8.4" />
-    <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.52.0" />
-    <PackageReference Include="NAudio" Version="3.1.0" />
-    <PackageReference Include="YoutubeExplode" Version="6.6.2" />
+    <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.53.1" />
+    <PackageReference Include="NAudio" Version="3.3.0" />
+    <PackageReference Include="YoutubeExplode" Version="6.6.3" />
   </ItemGroup>
 
 </Project>
